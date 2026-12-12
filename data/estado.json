@@ -1,0 +1,772 @@
+{
+ "fuentes": {
+  "BCRA A3500": {
+   "estado": "ok",
+   "filas": 38,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 0.5,
+   "detalle": "",
+   "error": ""
+  },
+  "BCRA tipos de pase": {
+   "estado": "ok",
+   "filas": 38,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 0.7,
+   "detalle": "",
+   "error": ""
+  },
+  "Yahoo (futuros CME)": {
+   "estado": "ok",
+   "filas": 27358,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 1.6,
+   "detalle": "",
+   "error": ""
+  },
+  "Westmetall (LME)": {
+   "estado": "ok",
+   "filas": 3367,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 5.9,
+   "detalle": "",
+   "error": ""
+  },
+  "SHFE (Shanghái)": {
+   "estado": "ok",
+   "filas": 50,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 10.7,
+   "detalle": "5 días con archivo; relleno hasta 2010-01-04",
+   "error": ""
+  },
+  "ZCE (Zhengzhou)": {
+   "estado": "ok",
+   "filas": 10,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 25.1,
+   "detalle": "5 días con archivo; relleno hasta 2016-01-04",
+   "error": ""
+  },
+  "NBS China": {
+   "estado": "ok",
+   "filas": 20,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 67.4,
+   "detalle": "2 informes nuevos; próxima página de relleno 63",
+   "error": "pág 67: 404 Client Error: Not Found for url: https://www.stats.gov.cn/sj/zxfb/index_67.html; pág 68: 404 Client Error: Not Found for url: https://www.stats.gov.cn/sj/zxfb/index_68.html; pág 69: 404 Client Error: Not Found for url: https://www.stats.gov.cn/sj/zxfb/index_69.html; pág 70: 404 Client Error: Not Found for url: https://www.stats.gov.cn/sj/zxfb/index_70.html; pág 71: 404 Client Error: No"
+  },
+  "Banco Mundial": {
+   "estado": "al día (no se volvió a pedir)",
+   "filas": 5621,
+   "ultimo_ok": "2026-12-11T23:42:00",
+   "segundos": 1.4,
+   "detalle": "",
+   "error": ""
+  },
+  "BLS (EE.UU.)": {
+   "estado": "ok",
+   "filas": 110,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 0.3,
+   "detalle": "",
+   "error": ""
+  },
+  "Comex Stat (Brasil)": {
+   "estado": "al día (no se volvió a pedir)",
+   "filas": 368,
+   "ultimo_ok": "2026-12-11T23:42:00",
+   "segundos": 94.8,
+   "detalle": "",
+   "error": ""
+  },
+  "Eurostat Comext": {
+   "estado": "al día (no se volvió a pedir)",
+   "filas": 198,
+   "ultimo_ok": "2026-12-11T23:42:00",
+   "segundos": 4.3,
+   "detalle": "",
+   "error": ""
+  },
+  "Eurostat PPI": {
+   "estado": "al día (no se volvió a pedir)",
+   "filas": 2114,
+   "ultimo_ok": "2026-12-11T23:42:00",
+   "segundos": 4.8,
+   "detalle": "",
+   "error": ""
+  },
+  "Banco de Japón": {
+   "estado": "al día (no se volvió a pedir)",
+   "filas": 560,
+   "ultimo_ok": "2026-12-11T23:42:00",
+   "segundos": 2.3,
+   "detalle": "",
+   "error": ""
+  },
+  "IBGE": {
+   "estado": "al día (no se volvió a pedir)",
+   "filas": 203,
+   "ultimo_ok": "2026-12-11T23:42:00",
+   "segundos": 1.9,
+   "detalle": "variables: {'1396': 'IPP - Variação mês/mês imediatamente anterior (M/M-1)', '1395': 'IPP - Variação acumulada no ano (em relação a dezembro do ano anterior)', '1394': 'IPP - Variação mês/mesmo mês do ano anterior (M/M-12)', '10008': 'IPP - Número-índice (dezembro de 2018 = 100)'}",
+   "error": ""
+  },
+  "India WPI": {
+   "estado": "al día (no se volvió a pedir)",
+   "filas": 172,
+   "ultimo_ok": "2026-12-11T23:42:00",
+   "segundos": 6.2,
+   "detalle": "",
+   "error": ""
+  },
+  "INDEC SIPM": {
+   "estado": "ok",
+   "filas": 1300,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 4.4,
+   "detalle": "",
+   "error": ""
+  },
+  "INDEC por producto": {
+   "estado": "ok",
+   "filas": 532,
+   "ultimo_ok": "2026-12-12T14:53:58",
+   "segundos": 3.5,
+   "detalle": "",
+   "error": ""
+  },
+  "Precio realizado (SEC)": {
+   "estado": "al día (no se volvió a pedir)",
+   "filas": 0,
+   "ultimo_ok": "2026-12-11T23:42:00",
+   "segundos": 10.1,
+   "detalle": "",
+   "error": ""
+  }
+ },
+ "cursores": {
+  "shfe": "2010-01-04",
+  "zce": "2016-01-04",
+  "nbs_pagina": 63,
+  "shfe_fallidos": []
+ },
+ "series": {
+  "hrc_eeuu_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4528,
+   "notas": []
+  },
+  "hrc_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 170,
+   "notas": []
+  },
+  "hrc_china_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 2790,
+   "notas": []
+  },
+  "hrc_europa_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 41,
+   "notas": []
+  },
+  "hrc_ue_import_china": {
+   "estado": "viejo",
+   "ultimo": "2026-09-01",
+   "obs": 297,
+   "notas": [
+    "último dato hace 102 días"
+   ]
+  },
+  "hrc_brasil_export": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 359,
+   "notas": []
+  },
+  "hrc_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 563,
+   "notas": []
+  },
+  "hrc_japon_import": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 443,
+   "notas": []
+  },
+  "frio_eeuu_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 533,
+   "notas": []
+  },
+  "frio_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 563,
+   "notas": []
+  },
+  "frio_japon_import": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 443,
+   "notas": []
+  },
+  "frio_brasil_export": {
+   "estado": "revisar",
+   "ultimo": "2026-11-01",
+   "obs": 359,
+   "notas": [
+    "salto de -36.2% en el último dato"
+   ]
+  },
+  "galv_eeuu_prima": {
+   "estado": "viejo",
+   "ultimo": "2026-11-24",
+   "obs": 1527,
+   "notas": [
+    "último dato hace 18 días"
+   ]
+  },
+  "galv_eeuu_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 533,
+   "notas": []
+  },
+  "galv_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 83,
+   "notas": []
+  },
+  "galv_japon_import": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 383,
+   "notas": []
+  },
+  "galv_brasil_export": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 359,
+   "notas": []
+  },
+  "barra_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "alambron_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "angulo_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "barra_china_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 3806,
+   "notas": []
+  },
+  "alambron_china_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 3781,
+   "notas": []
+  },
+  "barra_turquia_ue": {
+   "estado": "viejo",
+   "ultimo": "2026-09-01",
+   "obs": 297,
+   "notas": [
+    "último dato hace 102 días"
+   ]
+  },
+  "barra_brasil_export": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 359,
+   "notas": []
+  },
+  "largos_eeuu_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 533,
+   "notas": []
+  },
+  "barras_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 563,
+   "notas": []
+  },
+  "alambron_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 263,
+   "notas": []
+  },
+  "barras_india_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 43,
+   "notas": []
+  },
+  "chapa_gruesa_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "chapa_gruesa_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 323,
+   "notas": []
+  },
+  "tubo_sin_costura_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "tubos_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 263,
+   "notas": []
+  },
+  "inox_china_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 1569,
+   "notas": []
+  },
+  "inox_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 203,
+   "notas": []
+  },
+  "acero_eeuu_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 562,
+   "notas": []
+  },
+  "acero_ue_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 322,
+   "notas": []
+  },
+  "metalurgia_brasil_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 203,
+   "notas": []
+  },
+  "semis_brasil_export": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 359,
+   "notas": []
+  },
+  "mineral_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4052,
+   "notas": []
+  },
+  "mineral_banco_mundial": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 803,
+   "notas": []
+  },
+  "mineral_brasil_export": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 359,
+   "notas": []
+  },
+  "mineral_japon_import": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 563,
+   "notas": []
+  },
+  "carbon_coque_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "carbon_coque_brasil_import": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 359,
+   "notas": []
+  },
+  "carbon_coque_japon_import": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 563,
+   "notas": []
+  },
+  "carbon_coque_india_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 43,
+   "notas": []
+  },
+  "coque_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "coque_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 563,
+   "notas": []
+  },
+  "chatarra_eeuu_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 562,
+   "notas": []
+  },
+  "chatarra_ue_turquia": {
+   "estado": "viejo",
+   "ultimo": "2026-09-01",
+   "obs": 297,
+   "notas": [
+    "último dato hace 102 días"
+   ]
+  },
+  "chatarra_turquia_futuro": {
+   "estado": "viejo",
+   "ultimo": "2026-12-01",
+   "obs": 7,
+   "notas": [
+    "último dato hace 11 días"
+   ]
+  },
+  "chatarra_japon_export": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 323,
+   "notas": []
+  },
+  "arrabio_brasil_export": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 359,
+   "notas": []
+  },
+  "arrabio_india_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 43,
+   "notas": []
+  },
+  "dri_india_indice": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 43,
+   "notas": []
+  },
+  "ferrosilicio_china_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 2657,
+   "notas": []
+  },
+  "silicomanganeso_china_futuro": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 2657,
+   "notas": []
+  },
+  "ferromanganeso_japon_indice": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 263,
+   "notas": []
+  },
+  "cobre_lme": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4790,
+   "notas": []
+  },
+  "cobre_lme_stock": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4792,
+   "notas": []
+  },
+  "cobre_banco_mundial": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 803,
+   "notas": []
+  },
+  "cobre_comex": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 6604,
+   "notas": []
+  },
+  "cobre_shfe": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 3806,
+   "notas": []
+  },
+  "cobre_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "cobre_alemania": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 1221,
+   "notas": []
+  },
+  "laton_alemania": {
+   "estado": "ok",
+   "ultimo": "2026-12-10",
+   "obs": 4690,
+   "notas": []
+  },
+  "aluminio_lme": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4791,
+   "notas": []
+  },
+  "aluminio_lme_stock": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4791,
+   "notas": []
+  },
+  "aluminio_banco_mundial": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 803,
+   "notas": []
+  },
+  "aluminio_comex": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 3138,
+   "notas": []
+  },
+  "aluminio_prima_eeuu": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 3507,
+   "notas": []
+  },
+  "aluminio_prima_europa": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 2666,
+   "notas": []
+  },
+  "aluminio_shfe": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 3806,
+   "notas": []
+  },
+  "aluminio_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "niquel_lme": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4791,
+   "notas": []
+  },
+  "niquel_banco_mundial": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 803,
+   "notas": []
+  },
+  "niquel_shfe": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 2542,
+   "notas": []
+  },
+  "zinc_lme": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4791,
+   "notas": []
+  },
+  "zinc_banco_mundial": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 803,
+   "notas": []
+  },
+  "zinc_comex": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 2869,
+   "notas": []
+  },
+  "zinc_shfe": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 3806,
+   "notas": []
+  },
+  "zinc_china_spot": {
+   "estado": "ok",
+   "ultimo": "2026-11-30",
+   "obs": 178,
+   "notas": []
+  },
+  "estano_lme": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4791,
+   "notas": []
+  },
+  "estano_banco_mundial": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 803,
+   "notas": []
+  },
+  "estano_shfe": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 2542,
+   "notas": []
+  },
+  "plomo_lme": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 4791,
+   "notas": []
+  },
+  "plomo_banco_mundial": {
+   "estado": "ok",
+   "ultimo": "2026-11-01",
+   "obs": 803,
+   "notas": []
+  },
+  "plomo_shfe": {
+   "estado": "ok",
+   "ultimo": "2026-12-11",
+   "obs": 3513,
+   "notas": []
+  },
+  "ipim_metalicos_basicos": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 130,
+   "notas": []
+  },
+  "ipim_hierro_acero": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 130,
+   "notas": []
+  },
+  "ipim_no_ferrosos": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 130,
+   "notas": []
+  },
+  "ipim_fundicion": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 130,
+   "notas": []
+  },
+  "ipim_productos_metalicos": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 130,
+   "notas": []
+  },
+  "ipib_barras_acero": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 82,
+   "notas": []
+  },
+  "ipib_alambron": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 75,
+   "notas": []
+  },
+  "ipib_alambre_acero": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 53,
+   "notas": []
+  },
+  "ipib_chapas": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 131,
+   "notas": []
+  },
+  "icc_carpinteria_metalica": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 58,
+   "notas": []
+  },
+  "icc_acero_aletado": {
+   "estado": "ok",
+   "ultimo": "2026-10-01",
+   "obs": 133,
+   "notas": []
+  },
+  "rosario_materiales": {
+   "estado": "sin_datos"
+  },
+  "acero_region_sur_usd_t": {
+   "estado": "ok",
+   "ultimo": "2026-07-01",
+   "obs": 9,
+   "notas": []
+  }
+ },
+ "generado": "2026-12-12T14:53:58Z"
+}
